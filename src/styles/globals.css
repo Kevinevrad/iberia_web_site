@@ -1,0 +1,214 @@
+/* ============================================
+   DESIGN SYSTEM — Site Vitrine Premium
+   ============================================
+   Palette : Rouge profond + Noir + Blanc
+   Typographie : Maiandra GD (titres) / Inter (corps)
+   Style : Sobriété, élégance, premium
+   ============================================ */
+
+/* ─── Tailwind CSS v4 theme ─── */
+@theme {
+  --color-primary: var(--color-primary);
+  --color-primary-foreground: var(--color-primary-foreground);
+  --color-secondary: var(--color-secondary);
+  --color-secondary-foreground: var(--color-secondary-foreground);
+  --color-accent: var(--color-accent);
+  --color-accent-foreground: var(--color-accent-foreground);
+
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-foreground);
+  --color-card: var(--color-card);
+  --color-card-foreground: var(--color-card-foreground);
+  --color-popover: var(--color-popover);
+  --color-popover-foreground: var(--color-popover-foreground);
+  --color-muted: var(--color-muted);
+  --color-muted-foreground: var(--color-muted-foreground);
+  --color-border: var(--color-border);
+  --color-input: var(--color-input);
+  --color-ring: var(--color-ring);
+
+  --color-destructive: var(--color-destructive);
+  --color-destructive-foreground: var(--color-destructive-foreground);
+  --color-success: var(--color-success);
+  --color-success-foreground: var(--color-success-foreground);
+
+  --radius: 0.375rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+
+  --font-heading: 'Maiandra GD', 'Maiandra', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Consolas, monospace;
+
+  --container-max-width: 1280px;
+  --container-padding: 1rem;
+}
+
+/* ─── Thème LIGHT (par défaut) ─── */
+:root {
+  /* ▸ Rouge profond (Bordeaux) — Primary */
+  --color-primary: oklch(0.45 0.18 25);             /* #8B1A2B */
+  --color-primary-foreground: oklch(0.99 0 0);
+
+  --color-secondary: oklch(0.45 0.18 25 / 0.08);
+  --color-secondary-foreground: oklch(0.15 0 0);
+
+  --color-accent: oklch(0.45 0.18 25);
+  --color-accent-foreground: oklch(0.99 0 0);
+
+  /* ▸ Neutres — Noir élégant / Blanc pur */
+  --color-background: oklch(0.99 0 0);
+  --color-foreground: oklch(0.12 0 0);             /* #1A1A1A */
+  --color-card: oklch(0.99 0 0);
+  --color-card-foreground: oklch(0.12 0 0);
+  --color-popover: oklch(0.99 0 0);
+  --color-popover-foreground: oklch(0.12 0 0);
+  --color-muted: oklch(0.96 0 0);
+  --color-muted-foreground: oklch(0.55 0 0);
+  --color-border: oklch(0.88 0 0);
+  --color-input: oklch(0.92 0 0);
+  --color-ring: oklch(0.45 0.18 25);
+
+  /* ▸ Sémantique */
+  --color-destructive: oklch(0.55 0.20 25);
+  --color-destructive-foreground: oklch(0.99 0 0);
+  --color-success: oklch(0.50 0.15 150);
+  --color-success-foreground: oklch(0.99 0 0);
+
+  --radius: 0.375rem;
+  --transition-base: 250ms ease;
+  --transition-fast: 150ms ease;
+}
+
+/* ─── Thème DARK ─── */
+.dark {
+  --color-primary: oklch(0.60 0.18 25);
+  --color-primary-foreground: oklch(0.99 0 0);
+  --color-secondary: oklch(0.25 0.06 25);
+  --color-secondary-foreground: oklch(0.90 0 0);
+  --color-accent: oklch(0.60 0.18 25);
+  --color-accent-foreground: oklch(0.99 0 0);
+
+  --color-background: oklch(0.10 0 0);
+  --color-foreground: oklch(0.92 0 0);
+  --color-card: oklch(0.12 0 0);
+  --color-card-foreground: oklch(0.92 0 0);
+  --color-popover: oklch(0.12 0 0);
+  --color-popover-foreground: oklch(0.92 0 0);
+  --color-muted: oklch(0.18 0 0);
+  --color-muted-foreground: oklch(0.65 0 0);
+  --color-border: oklch(0.22 0 0);
+  --color-input: oklch(0.22 0 0);
+  --color-ring: oklch(0.60 0.18 25);
+
+  --color-destructive: oklch(0.40 0.16 25);
+  --color-destructive-foreground: oklch(0.90 0 0);
+  --color-success: oklch(0.40 0.12 150);
+  --color-success-foreground: oklch(0.90 0 0);
+}
+
+/* ─── Base Reset ─── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-foreground);
+  background-color: var(--color-background);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── Hiérarchie Typographique ─── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  color: var(--color-foreground);
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+  font-weight: 600;
+}
+
+h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+p {
+  line-height: 1.7;
+  color: var(--color-muted-foreground);
+}
+
+small, .text-small {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+/* ─── Accessibilité ─── */
+:focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--color-muted); }
+::-webkit-scrollbar-thumb {
+  background: var(--color-muted-foreground);
+  border-radius: var(--radius);
+}
+
+/* ─── Reduced motion ─── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ─── Utilitaires ─── */
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0;
+}
+
+.transition-default { transition: all var(--transition-base); }
+.transition-fast { transition: all var(--transition-fast); }
