@@ -1,6 +1,6 @@
-import Navbar from './Navbar'
-import { Button } from '@/components/ui/button'
-import { LOGO } from '@/lib/constants'
+import Navbar from "./Navbar";
+import { Button } from "@/components/ui/button";
+import { LOGO } from "@/lib/constants";
 
 /**
  * Header component with logo, navigation, and CTA button.
@@ -11,13 +11,7 @@ function Header() {
       <div className="container mx-auto flex items-center justify-between px-4 py-3">
         {/* Logo */}
         <a href="/" className="flex items-center gap-2">
-          <img
-            src={LOGO.main}
-            alt={LOGO.alt}
-            className="h-10 w-auto"
-            width="120"
-            height="40"
-          />
+          <img src={LOGO.main} alt={LOGO.alt} className="h-15 w-auto" />
         </a>
 
         {/* Navigation */}
@@ -25,11 +19,11 @@ function Header() {
 
         {/* CTA placeholder */}
         <Button size="sm" variant="default">
-          CTA
+          Vérifier mon éligibilité
         </Button>
       </div>
     </header>
-  )
+  );
 }
 
-export default Header
+export default Header;
