@@ -5,6 +5,8 @@ import About from '@/pages/About'
 import Services from '@/pages/Services'
 import Projects from '@/pages/Projects'
 import Contact from '@/pages/Contact'
+import Eligibilite from '@/pages/Eligibilite'
+import FiscaliteEspagne from '@/pages/FiscaliteEspagne'
 import NotFound from '@/pages/NotFound'
 
 function App() {
@@ -16,6 +18,8 @@ function App() {
         <Route path="services" element={<Services />} />
         <Route path="projects" element={<Projects />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="eligibilite" element={<Eligibilite />} />
+        <Route path="fiscalite-espagne" element={<FiscaliteEspagne />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

@@ -2,12 +2,14 @@
    DESIGN SYSTEM — Site Vitrine Premium
    ============================================
    Palette : Rouge profond + Noir + Blanc
-   Typographie : Maiandra GD (titres) / Inter (corps)
+   Typographie : Montserrat ExtraBold (titres) / Inter (corps)
    Style : Sobriété, élégance, premium
    ============================================ */
 
-/* ─── Tailwind CSS v4 theme ─── */
-@theme {
+/* ─── Tailwind CSS v4 theme ───
+   `inline` permet de référencer les variables CSS définies
+   dans :root / .dark sans auto-référence circulaire. */
+@theme inline {
   --color-primary: var(--color-primary);
   --color-primary-foreground: var(--color-primary-foreground);
   --color-secondary: var(--color-secondary);
@@ -48,14 +50,14 @@
 
 /* ─── Thème LIGHT (par défaut) ─── */
 :root {
-  /* ▸ Rouge profond (Bordeaux) — Primary */
-  --color-primary: oklch(0.45 0.18 25);             /* #8B1A2B */
+  /* ▸ Rouge Iberia (#DD082C) — Primary (aligné sur le Hero et le Header) */
+  --color-primary: #DD082C;
   --color-primary-foreground: oklch(0.99 0 0);
 
-  --color-secondary: oklch(0.45 0.18 25 / 0.08);
+  --color-secondary: rgb(221 8 44 / 0.08);
   --color-secondary-foreground: oklch(0.15 0 0);
 
-  --color-accent: oklch(0.45 0.18 25);
+  --color-accent: #DD082C;
   --color-accent-foreground: oklch(0.99 0 0);
 
   /* ▸ Neutres — Noir élégant / Blanc pur */
@@ -69,7 +71,7 @@
   --color-muted-foreground: oklch(0.55 0 0);
   --color-border: oklch(0.88 0 0);
   --color-input: oklch(0.92 0 0);
-  --color-ring: oklch(0.45 0.18 25);
+  --color-ring: #DD082C;
 
   /* ▸ Sémantique */
   --color-destructive: oklch(0.55 0.20 25);
@@ -84,12 +86,12 @@
 
 /* ─── Thème DARK ─── */
 .dark {
-  --color-primary: oklch(0.60 0.18 25);
-  --color-primary-foreground: oklch(0.99 0 0);
+  --color-primary: #FF4D5E;
+  --color-primary-foreground: oklch(0.12 0 0);
   --color-secondary: oklch(0.25 0.06 25);
   --color-secondary-foreground: oklch(0.90 0 0);
-  --color-accent: oklch(0.60 0.18 25);
-  --color-accent-foreground: oklch(0.99 0 0);
+  --color-accent: #FF4D5E;
+  --color-accent-foreground: oklch(0.12 0 0);
 
   --color-background: oklch(0.10 0 0);
   --color-foreground: oklch(0.92 0 0);
@@ -101,7 +103,7 @@
   --color-muted-foreground: oklch(0.65 0 0);
   --color-border: oklch(0.22 0 0);
   --color-input: oklch(0.22 0 0);
-  --color-ring: oklch(0.60 0.18 25);
+  --color-ring: #FF4D5E;
 
   --color-destructive: oklch(0.40 0.16 25);
   --color-destructive-foreground: oklch(0.90 0 0);
